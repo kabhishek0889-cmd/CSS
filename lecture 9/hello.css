@@ -1,0 +1,45 @@
+/* span{
+    color:yellow;
+}
+ul{
+    color: blue;
+}
+.hello{
+    color: brown;
+}
+#abhi{
+    color:chartreuse
+} */
+
+/* div > p{
+    color: blue;
+} */
+
+/* a + p{
+    color: brown;
+}
+
+h1:hover{
+    color: blue;
+}
+li:hover{
+    color: red;
+} */
+/* li:last-child {
+    color:red
+} */
+/* 
+li:nth-child(2n){
+    color: blueviolet;
+} */
+
+h1::after{
+    content: " ji ";
+}
+h1::first-letter{
+    color: blue;
+}
+h1::selection{
+    color: aqua;
+    background-color: brown;
+}

@@ -1,0 +1,48 @@
+/* #hello{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+} */
+
+/* #abhi{
+    font-size:xx-large;
+} */
+/* p{
+    font-size: xx-large;
+    font-weight: 700;
+} */
+/* #hi{
+    font-style: italic;
+     font-variant: small-caps; 
+    line-height: 2;
+    letter-spacing: 3px;
+    text-transform:lowercase;
+} */
+
+/* #abhishek{
+    text-align:center;
+    border: 1px solid red;
+    text-decoration:underline dashed;
+    text-decoration: underline wavy;
+    text-transform:lowercase;
+} */
+
+ /* span{
+    text-align: center;
+    border: solid red;
+}  */
+/* #hi{
+    text-indent:100px;
+
+} */
+/* #shadow{
+    letter-spacing: 10px;
+    text-shadow:10px 10px 10px red;
+} */
+#color{
+    color: blue;
+    color: #ff0000;
+    color: rgb(34, 255, 0);
+    color: hsl(360,100%, 70%);
+    background-color: hsl(240, 100%, 20%);
+}
+
+

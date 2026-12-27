@@ -1,0 +1,27 @@
+/* h1{
+    background-color: blue;
+} */
+
+#wrapper{
+    /* background :linear-gradient(to right, red, blue); */
+    /* background :linear-gradient(45deg, red, blue); */
+    /* background :radial-gradient(circle, red, blue); */
+  /* background: conic-gradient(red,blue,yellow); */ 
+  /* background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDzpOn3H-C67KLR8_kWSxP9B5K3a2gb2_AhMijZcRvWQ&s=10); */
+  /* background-repeat: no-repeat;
+  height: 500px;
+  border:1px solid black;
+  background-size: contain;
+  background-position: bottom; */
+   
+    
+
+   border: 2px solid,blue;
+   padding: 40px;
+   margin-bottom: 40px;
+}
+p{
+  border: 2px solid black;
+  padding:0 40px 0 40px;
+  box-sizing:border-box;
+}
